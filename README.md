@@ -1,6 +1,37 @@
-# Ky / @Kyronaextra
+# KyleighMay/ @Kyronaextra
 
-**Founder of [JANA X402](https://janax402.onrender.com/).**
+**creator of [JANA X402](https://janax402.onrender.com/).**
+JANA X402 is a payment rail built around the open x402 protocol. It is designed for high-risk or thin-margin businesses that traditional payment processors often charge high fees, impose reserves, or deplatform. ￼
+x402 is an open standard that activates the almost dead & abandoned HTTP 402 “Payment Required” status code. 
+A server can reply to a request with a price (usually in stablecoins such as USDC).
+The client (human app or AI agent) “signs” a payment authorization and retries the request; 
+a “facilitator” then verifies and settles it onchain. No accounts, API keys, or traditional checkout flows are required.
+JANA is a concrete implementation focused on sovereignty and accessibility. It targets operators who face 8–12%+ fees, rolling reserves, and account freezes (examples cited include vape/cannabis retail, adult creators, and side-income businesses), while grocery stores or lower-risk merchants pay ~2%. ￼
+principles from the project:
+•  Self custody first: Keys stay in a local signer. I built mine with rust. you can do what you want. 
+A stateless facilitator (Go) only verifies signatures & settles on chain (using EIP-3009). The facilitator can stall.. or fail but CAN NOT move funds beyond what the keyholder authorized.
+
+ “Hold your keys. Hold your obligations. Nobody can freeze what’s yours.”
+ 
+Payment as a PROTOCOL, NOT a vendor relationship. 
+ 
+ Settlement finality is intended to reduce the “risk pricing” that justifies high interchange/processor fees. I’m sure you’ve had enough of those stacking up. 
+ 
+•  Local control for anything touching secrets (signing, inference, ledger state).
+
+
+Architecture…(simplified)
+• optional Local Rust signer (keys never leave the process) + Go facilitator (verification/nonce checks/settlement) + Python intent/brain layer + custom wallet UX.
+•  Jana Settles primarily on Ethereum L1 (USDC); and also targets Arbitrum Sepolia-style x402 exchanges with a three-tier design
+(JANA “the Will” for intent, HERMES for negotiation, JANUS for independent verification). ￼
+The name comes from the my mother, Johna (a data programmer/analyst).
+
+There is also a related “brother-concept” called JanusX402. Status is closed beta / working prototype that has been tested with real money; public repos and a Telegram beta group exist, with more components still in progress
+
+(multi asset, merchant dashboard, etc.).
+It is not audited and carries the usual crypto caveats.
+so what? I’m researching. fuck off. Just give Uncle Sam what he’s owed and there’s no issue. 
+you can hook up your own time stamped ledger too.
 
 i like financial freedom, unrestricted computation, and the rest of the US to burn into decentralization (it’s for the better)
 
@@ -28,7 +59,12 @@ That’s why my ~rebellious~ other projects turned from using stripe, to doing Z
 Not because I’m doing anything illegal but was frustrated with my bank closing my accounts // or having bad logs after implementing a new cryptocurrency feature. 
 (maybe don’t invite unstable environments into banking? wtf?)!
 
-I don’t want to be the one getting punished while the rest of the world adapts to the new era 
+why do we get punished while the rest of the oligarchs and soulless npcs adapt to the new era? 
+JANA is my safety. 
+
+x402 is the open HTTP-native payment standard (especially useful for agents and micropayments). JANA X402 founded by @kyronaextra is an individual-built, self-custodial rail on that idea, aimed at giving high-fee or marginalized businesses direct, non custodial settlement without relying on traditional processors that can freeze accounts or take large cuts. It prioritizes key control and protocol-level payments over convenience features like chargebacks.
+
+Originally wanted to submit this for Arbitrum / Robinhood’s hackathon but Robinhood pissed me off recently. arbitrum I still luv u.
 
 ## Selected projects being refined
 
