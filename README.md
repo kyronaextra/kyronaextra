@@ -1,4 +1,4 @@
-# KyleighMay/ @Kyronaextra
+# Kyleigh May / @Kyronaextra on instagram
 
 **creator of [JANA X402](https://janax402.onrender.com/).**
 JANA X402 is a payment rail built around the open x402 protocol. It is designed for high-risk or thin-margin businesses that traditional payment processors often charge high fees, impose reserves, or deplatform. ￼
