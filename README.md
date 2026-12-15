@@ -2,9 +2,9 @@
 
 **Founder of [JANA X402](https://janax402.onrender.com/).**
 
-I build software at the intersection of financial infrastructure, autonomous agents and distributed systems. My focus is making financial authority explicit, verification independent and system behavior reproducible.
+learning at the intersection of financial infrastructure, autonomous agents and distributed systems. My focus is making financial authority explicit, verification independent and system behavior reproducible.
 
-## Selected work
+## Selected projects being refined
 
 | Project | Focus | Stack |
 | --- | --- | --- |
